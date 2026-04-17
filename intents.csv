@@ -1,0 +1,135 @@
+message,intent
+hello,greetings
+good morning,greetings
+good evening,greetings
+good afternoon,greetings
+ hey there,greetings
+hi there,greetings
+greetings,greetings
+whats up?,greetings
+"Hello, how are you?",greetings
+"Hi, can you help me?",greetings
+"Hey, need some help",greetings
+Good day!,greetings
+"Hi, I have a question",greetings
+namaste,greetings
+hi,greetings
+,
+Where is my order?,order_status
+Can you track my package?,order_status
+My item hasn't arrived yet,order_status
+Has my product shipped?,order_status
+Still waiting for delivery,order_status
+I didn’t get my order,order_status
+Is my order out for delivery?,order_status
+What’s the status of my shipment?,order_status
+Track my parcel please,order_status
+Any updates on my delivery?,order_status
+Did my order ship today?,order_status
+Can you confirm my order was placed?,order_status
+Why is my order still pending?,order_status
+Where’s my tracking info?,order_status
+When should I expect my delivery?,order_status
+,
+How do I get a refund?,refund_policy
+What’s your refund policy?,refund_policy
+Can I return this for a refund?,refund_policy
+How long do refunds take?,refund_policy
+Do you offer full refunds?,refund_policy
+What items are refundable?,refund_policy
+How do I request a refund?,refund_policy
+Can I get my money back?,refund_policy
+What if I’m not satisfied with my purchase?,refund_policy
+Are there any restocking fees?,refund_policy
+How do I return an item for a refund?,refund_policy
+Is there a time limit for refunds?,refund_policy
+Can I get a refund without returning the item?,refund_policy
+What if my refund hasn’t arrived?,refund_policy
+Do I need a receipt for a refund?,refund_policy
+,
+I want to return my product,return_request
+How do I return an item?,return_request
+Where do I send my return?,return_request
+Can I exchange this instead?,return_request
+What’s the return process?,return_request
+Do you cover return shipping?,return_request
+How long do I have to return something?,return_request
+Can I return this in-store?,return_request
+Where’s my return label?,return_request
+How do I start a return?,return_request
+What’s your return window?,return_request
+Can I return a used item?,return_request
+Do I need the original packaging?,return_request
+How do I track my return?,return_request
+What if my return is lost?,return_request
+,
+How can I place an order?,how_to_buy
+How do I buy this product?,how_to_buy
+What payment methods do you accept?,how_to_buy
+Can I pay with cash?,how_to_buy
+Do you offer installment payments?,how_to_buy
+How do I checkout?,how_to_buy
+Is there a discount code?,how_to_buy
+Can I buy this as a gift?,how_to_buy
+How do I add items to my cart?,how_to_buy
+Can I order by phone?,how_to_buy
+How do I use a promo code?,how_to_buy
+Do you ship internationally?,how_to_buy
+Can I reserve an item before buying?,how_to_buy
+How do I create an account to buy?,how_to_buy
+What’s the minimum order amount?,how_to_buy
+,
+How can I sell something here,how_to_sell
+How do I list an item for sale?,how_to_sell
+What are the seller fees?,how_to_sell
+Can I sell used items?,how_to_sell
+How do I create a seller account?,how_to_sell
+What’s the process for selling?,how_to_sell
+How do I get paid for my sales?,how_to_sell
+Are there any restrictions on what I can sell?,how_to_sell
+How do I set my price?,how_to_sell
+Can I sell internationally?,how_to_sell
+How do I ship sold items?,how_to_sell
+What’s the commission rate?,how_to_sell
+How do I manage my listings?,how_to_sell
+Can I promote my listings?,how_to_sell
+How long does it take to approve a seller account?,how_to_sell
+,
+,
+This product is broken,complaint
+I received the wrong item,complaint
+My order is missing parts,complaint
+The quality is terrible,complaint
+This isn’t what I ordered,complaint
+The item arrived damaged,complaint
+The service was slow,complaint
+I was overcharged,complaint
+The description was misleading,complaint
+The package was empty,complaint
+The customer service was rude,complaint
+My issue hasn’t been resolved,complaint
+The product doesn’t work,complaint
+I never got my refund,complaint
+This is unacceptable,complaint
+,
+Thanks,thank_you
+Thank you,thank_you
+Appreciate it,thank_you
+Thanks for your help,thank_you
+"That was helpful, thanks",thank_you
+Thank you so much,thank_you
+I appreciate your support,thank_you
+Thanks a lot,thank_you
+"Great, thank you",thank_you
+"Perfect, thanks",thank_you
+Thanks for the quick response,thank_you
+"You’ve been very helpful, thanks",thank_you
+Thanks for solving my issue,thank_you
+Much appreciated,thank_you
+"Thank you, goodbye",thank_you
+,
+How do I request a refund?,refund_steps
+Steps to get a refund,refund_steps
+Can you tell me how to refund?,refund_steps
+How can I apply for a refund?,refund_steps
+Tell me how to request a refund,refund_steps
